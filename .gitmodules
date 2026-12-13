@@ -1,0 +1,6 @@
+[submodule "lab9"]
+	path = lab9
+	url = https://github.com/pistachioFan/proglabs
+[submodule "lab10"]
+	path = lab10
+	url = https://github.com/pistachioFan/pl_gameoflife
